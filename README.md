@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GAMG981222MDFRNR05
+GAMG981222MDFRNR05
